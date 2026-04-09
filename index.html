@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breach Grid Hacker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+
+<body>
+    <div id="app-container">
+        <div id="game-container">
+            <h1>Breach Grid Hacker</h1>
+
+            <div class="panel" id="sequences-panel">
+                <h2>Target Sequences</h2>
+                <div id="sequences-container"></div>
+            </div>
+
+            <div class="panel" id="grid-panel">
+                <div id="grid-container"></div>
+            </div>
+
+            <div class="panel" id="buffer-panel">
+                <h2>Buffer</h2>
+                <div id="buffer-container"></div>
+            </div>
+
+            <div class="controls">
+                <label>
+                    <input type="radio" name="algorithm" value="dfs" checked> DFS
+                </label>
+                <label>
+                    <input type="radio" name="algorithm" value="astar"> A*
+                </label>
+            </div>
+            <div class="controls">
+                <button id="solve-btn">AI Solve</button>
+                <button id="reset-btn">Reset</button>
+            </div>
+
+            <div id="game-status"></div>
+        </div>
+
+        <div id="graph-container"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
